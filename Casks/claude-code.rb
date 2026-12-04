@@ -2,11 +2,11 @@ cask "claude-code" do
   arch arm: "arm64", intel: "x64"
   os macos: "darwin", linux: "linux"
 
-  version "2.1.335"
-  sha256 arm:          "b76fab0438c7eecafb5461d11bec1fa038268f393795bed932f3b124bb12d27c",
-         x86_64:       "7bdb1026ff9b96a0d91973a5ab07c8679b0568c1a4c7d26ac19f80e475135e10",
-         arm64_linux:  "118fd760c9d782a5068216f28fb5c6f47cdfe14cec629c9236685a96670dc6c8",
-         x86_64_linux: "bddfd8542422b9ffa26d9d21e5cad439fa825a211ec471cbe36b79ba51fbd848"
+  version "2.1.337"
+  sha256 arm:          "75b51a9f6ec341865954479a8ea2096e4831222816712b51bb32ace1ee45657f",
+         x86_64:       "c42fbaf51be2563b983cc7ec7926688fa1dc994857c1c550220b0099fcdf4d8f",
+         arm64_linux:  "1159d8c5981163c3c988f8f543f0314ae2decee19d9c97926bad203ce93fb5ca",
+         x86_64_linux: "e102f5752019657477a0f39f9c8eed2bab7bf99e6adbbe4be10f939a8990e282"
 
   url "https://storage.googleapis.com/claude-code-dist-86c565f3-f756-42ad-8dfa-d59b1c096819/claude-code-releases/#{version}/#{os}-#{arch}/claude"
   name "Claude Code"
